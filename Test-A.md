@@ -1,10 +1,8 @@
 Welcome to the service wiki!
 > ## __목차__
-1. history
 2. 가공 업무 사례
 3. 사업 실적(일부)
 4. 연혁
-## **Hermesys** _history_
  
 ## **가공 업무 사례**
  * 통계자료 DB구축
