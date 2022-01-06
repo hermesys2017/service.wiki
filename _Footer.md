@@ -1,5 +1,6 @@
 # **Hermesys** _history_
- 
+ ![연구소] (file://hmsop1/FileServer/Archive/%EA%B4%80%EB%A6%AC/%EB%8C%80%EC%99%B8%EC%A6%9D%EB%B9%99%EC%84%9C/%EA%B8%B0%EC%97%85%EB%B6%80%EC%84%A4%EC%97%B0%EA%B5%AC%EC%86%8C%20%EC%9D%B8%EC%A6%9D%EC%84%9C_20170326.png)
+
 ## **가공 업무 사례**
 * 통계자료 DB구축
     + 서울 서베이, 인구주택총조사, 사업체조사 등의 <span style="color:red">지점, 지역</span> 데이터
