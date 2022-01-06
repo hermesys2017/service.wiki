@@ -6,7 +6,7 @@
 ## **Hermesys** _history_
  
 ## **가공 업무 사례**
-* 통계자료 DB구축
+ * 통계자료 DB구축
     + 서울 서베이, 인구주택총조사, 사업체조사 등의 <span style="color:red">지점, 지역</span> 데이터
 ![통계 데이터가공](https://hermesys.cafe24.com/images/8486001.jpg)   
 * 홍수 위험 전망 시스템
