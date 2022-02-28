@@ -1,4 +1,4 @@
-<table style="border: 2px;">
+<table style="border: 3px;">
     <tr>
         <td> 항목 </td>
         <td> 기초자료 </td>
